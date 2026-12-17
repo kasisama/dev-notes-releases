@@ -1,18 +1,18 @@
 {
-  "version": "1.0.1",
-  "build_number": 2,
-  "release_notes": "## GeekNotes 公司版 1.0.1\n\n- 首次登录或注册时已填好公司服务地址，可以直接输入账号和主密码。\n- 升级后保留你之前保存的服务地址。复制 MCP 地址时会使用当前连接的服务器。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.1-windows-x64-setup.exe`。Android 请下载 `GeekNotesCompany-1.0.1-android-universal.apk`。\n- 公司版和个人版独立更新。个人版用户请使用[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
-  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.1",
+  "version": "1.0.2",
+  "build_number": 3,
+  "release_notes": "## GeekNotes 公司版 1.0.2\n\n- 修复 Windows 版计划到期不通知的问题。当前工作空间解锁后，未完成的计划到点会在 Windows 通知中心显示。可在「设置 → 系统偏好设置」发送测试通知。\n- Windows 点击关闭按钮时，默认直接退出。选择「隐藏到后台」后会自动进入低功耗模式，继续接收提醒。单击托盘图标恢复窗口，右键可退出。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.2-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.2-android-universal.apk`。两个平台均沿用原有更新渠道。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.2",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.1/GeekNotesCompany-1.0.1-windows-x64-setup.exe",
-      "sha256": "5389aa36ecef231bd51f2632bd5b8da042e41421ba7f36cd73f532716d190afc",
-      "size": 21118998
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-windows-x64-setup.exe",
+      "sha256": "5d33432a0aa094e18914546fcdbe890f548d5f557f155832d0c3ef68f79ef77f",
+      "size": 21131817
     },
     "android-universal": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.1/GeekNotesCompany-1.0.1-android-universal.apk",
-      "sha256": "24f6640aa7bb4834796943190cf8d85bb1dc890558962852b1da1cdc9107ede4",
-      "size": 77875637
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-android-universal.apk",
+      "sha256": "dcd9cc4373e39f25f55d9abc369e8ee5ff78db944529173983327a5a6ebbb363",
+      "size": 77957585
     }
   }
 }
