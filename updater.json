@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "build_number": 1,
+  "release_notes": "## GeekNotes 公司版 1.0.0\n\n- Windows 64 位请下载 `GeekNotesCompany-1.0.0-windows-x64-setup.exe`。Android 请下载 `GeekNotesCompany-1.0.0-android-universal.apk`。\n- 首次登录填写管理员提供的公司 HTTPS 地址。账号和数据与个人版独立，个人版用户请继续使用[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。\n- 笔记和待办通过 HTTPS 同步，服务器可解密。AI 连接默认只读，可按工作空间和栏目授权，不开放锁定内容。\n- 应用启动时联网检查公司版更新，后续更新无需手动下载清单。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.0",
+  "platforms": {
+    "windows-x64": {
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.0/GeekNotesCompany-1.0.0-windows-x64-setup.exe",
+      "sha256": "0bdc13c531491eeef0375bcb985839a7431b55a13728222867652e96cbdd7bef",
+      "size": 21119780
+    },
+    "android-universal": {
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.0/GeekNotesCompany-1.0.0-android-universal.apk",
+      "sha256": "014cce382f900920f086276bc91326649c05b9d2e86f043466b50d261534b5c5",
+      "size": 77892017
+    }
+  }
+}
