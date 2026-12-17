@@ -1,18 +1,18 @@
 {
-  "version": "1.0.2",
-  "build_number": 3,
-  "release_notes": "## GeekNotes 公司版 1.0.2\n\n- 修复 Windows 版计划到期不通知的问题。当前工作空间解锁后，未完成的计划到点会在 Windows 通知中心显示。可在「设置 → 系统偏好设置」发送测试通知。\n- Windows 点击关闭按钮时，默认直接退出。选择「隐藏到后台」后会自动进入低功耗模式，继续接收提醒。单击托盘图标恢复窗口，右键可退出。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.2-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.2-android-universal.apk`。两个平台均沿用原有更新渠道。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
-  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.2",
+  "version": "1.0.3",
+  "build_number": 4,
+  "release_notes": "## GeekNotes 公司版 1.0.3\n\n- 改善 Android 玻璃模式下从笔记详情返回列表、切换到计划页时的流畅度，保留原有玻璃效果和转场动画。\n- 优化长笔记、源码预览和待办列表的加载与滚动，减少大量笔记同步时的界面停顿。\n- 优化 Windows 明暗主题切换，修复调整窗口宽度跨越布局分界时可能丢失编辑内容和选区的问题。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.3-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.3-android-universal.apk`。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.3",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-windows-x64-setup.exe",
-      "sha256": "5d33432a0aa094e18914546fcdbe890f548d5f557f155832d0c3ef68f79ef77f",
-      "size": 21131817
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.3/GeekNotesCompany-1.0.3-windows-x64-setup.exe",
+      "sha256": "2b43e6780708de9022d78122c774be8a663f89ee1624b2605b93905c5b3e248c",
+      "size": 21151531
     },
     "android-universal": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-android-universal.apk",
-      "sha256": "dcd9cc4373e39f25f55d9abc369e8ee5ff78db944529173983327a5a6ebbb363",
-      "size": 77957585
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.3/GeekNotesCompany-1.0.3-android-universal.apk",
+      "sha256": "d5c56b6a1685ddba9d2791b8650c10470a8ac32edf09b686807217498e1f1b4e",
+      "size": 78154193
     }
   }
 }
