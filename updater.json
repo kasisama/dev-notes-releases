@@ -1,17 +1,17 @@
 {
-  "version": "1.0.6",
-  "build_number": 7,
-  "release_notes": "## GeekNotes 公司版 1.0.6\n\n- 滚动设置页时，左侧目录高亮平滑跟随。点击跨组跳转时，直接选中目标分组。\n- AI 连接的访问范围改为并排选项，当前权限一目了然。\n- 保存权限、复制地址或令牌后，结果统一显示在底部，不再挤动设置内容。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.6-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.6-android-universal.apk`。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
-  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.6",
+  "version": "1.0.0",
+  "build_number": 12,
+  "release_notes": "## GeekNotes 公司版 1.0.0 正式版\n\n使用公司账号登录，管理项目笔记、待办和提醒。公司版有独立的安装包和更新渠道。\n\n- Windows 64 位请下载 `GeekNotesCompany-1.0.0-windows-x64-setup.exe`。\n- Android 请下载 `GeekNotesCompany-1.0.0-android-universal.apk`。\n\n本次重新从 1.0.0 开始编号。已安装更高版本号的用户，请下载对应版本的安装包直接覆盖安装，无需卸载。之后可在「设置 → 应用更新」中检查更新。\n\n个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.0",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.6/GeekNotesCompany-1.0.6-windows-x64-setup.exe",
-      "sha256": "0f5f073bbbcdda614be649f5518d5ea49ccebb986fc9eb195c96208d7c3c3adb",
-      "size": 21158474
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.0/GeekNotesCompany-1.0.0-windows-x64-setup.exe",
+      "sha256": "98d880f7c49b247cc8fff7a337706e67f6fea90fa43bda6b7e0d9a5d7c46959a",
+      "size": 21158827
     },
     "android-universal": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.6/GeekNotesCompany-1.0.6-android-universal.apk",
-      "sha256": "8fafff12caf278f8fa24a04fd63c61728e37e3aeaa81d1fcfaf944f3727b80f8",
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.0/GeekNotesCompany-1.0.0-android-universal.apk",
+      "sha256": "cacc883aa1698a1d3201a2be69ec914f241c9f1480c7b166787b35f440b0d5ad",
       "size": 78072273
     }
   }
