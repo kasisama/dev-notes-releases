@@ -1,18 +1,18 @@
 {
-  "version": "1.0.5",
-  "build_number": 6,
-  "release_notes": "## GeekNotes 公司版 1.0.5\n\n- 重新整理设置页。桌面端用固定目录跳转，手机端可从顶部菜单切换分组。\n- 调整资料、主题和系统偏好的排版，减少大块留白，解决玻璃模式下标题遮挡内容的问题。\n- 修复编辑资料或修改主密码后关闭弹窗时可能出现的异常。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.5-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.5-android-universal.apk`。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
-  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.5",
+  "version": "1.0.6",
+  "build_number": 7,
+  "release_notes": "## GeekNotes 公司版 1.0.6\n\n- 滚动设置页时，左侧目录高亮平滑跟随。点击跨组跳转时，直接选中目标分组。\n- AI 连接的访问范围改为并排选项，当前权限一目了然。\n- 保存权限、复制地址或令牌后，结果统一显示在底部，不再挤动设置内容。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.6-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.6-android-universal.apk`。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.6",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.5/GeekNotesCompany-1.0.5-windows-x64-setup.exe",
-      "sha256": "3bc656602e829782f5861f237f86afa093f84a4004e7b10eaa8b7b54453db169",
-      "size": 21157117
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.6/GeekNotesCompany-1.0.6-windows-x64-setup.exe",
+      "sha256": "0f5f073bbbcdda614be649f5518d5ea49ccebb986fc9eb195c96208d7c3c3adb",
+      "size": 21158474
     },
     "android-universal": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.5/GeekNotesCompany-1.0.5-android-universal.apk",
-      "sha256": "fae47043a595ab61d03a0b3f954d25acb47ccb7d255947cfae6ea1231a9addf8",
-      "size": 78236089
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.6/GeekNotesCompany-1.0.6-android-universal.apk",
+      "sha256": "8fafff12caf278f8fa24a04fd63c61728e37e3aeaa81d1fcfaf944f3727b80f8",
+      "size": 78072273
     }
   }
 }
