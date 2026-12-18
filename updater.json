@@ -1,18 +1,18 @@
 {
-  "version": "1.0.4",
-  "build_number": 5,
-  "release_notes": "## GeekNotes 公司版 1.0.4\n\n- 优化 Android 玻璃模式下从笔记详情返回列表时的底栏动画，减少转场卡顿，保留原有玻璃效果和动画节奏。\n- 优化计划页的列表绘制和玻璃背景处理，减少进入计划页时的重复绘制。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.4-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.4-android-universal.apk`。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
-  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.4",
+  "version": "1.0.5",
+  "build_number": 6,
+  "release_notes": "## GeekNotes 公司版 1.0.5\n\n- 重新整理设置页。桌面端用固定目录跳转，手机端可从顶部菜单切换分组。\n- 调整资料、主题和系统偏好的排版，减少大块留白，解决玻璃模式下标题遮挡内容的问题。\n- 修复编辑资料或修改主密码后关闭弹窗时可能出现的异常。\n- Windows 64 位请下载 `GeekNotesCompany-1.0.5-windows-x64-setup.exe`，Android 请下载 `GeekNotesCompany-1.0.5-android-universal.apk`。\n- 公司版与个人版独立更新。个人版用户请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.5",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.4/GeekNotesCompany-1.0.4-windows-x64-setup.exe",
-      "sha256": "5c89af149e94e4c0a7ab63ed5108d6ced17424a162b0a3074db5a46598f49242",
-      "size": 21150613
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.5/GeekNotesCompany-1.0.5-windows-x64-setup.exe",
+      "sha256": "3bc656602e829782f5861f237f86afa093f84a4004e7b10eaa8b7b54453db169",
+      "size": 21157117
     },
     "android-universal": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.4/GeekNotesCompany-1.0.4-android-universal.apk",
-      "sha256": "a452cd26a205871bf9126c2d606a6d0a016ce81afc1c9210a583a360f2b605b3",
-      "size": 78154193
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.5/GeekNotesCompany-1.0.5-android-universal.apk",
+      "sha256": "fae47043a595ab61d03a0b3f954d25acb47ccb7d255947cfae6ea1231a9addf8",
+      "size": 78236089
     }
   }
 }
