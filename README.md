@@ -15,7 +15,7 @@
 
 ## 下载与更新
 
-打开[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)或[公司版下载页](https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.0)，在页面下方的 **Assets** 中选择安装包。两版独立安装和更新。
+打开[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)或[公司版下载页](https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.2)，在页面下方的 **Assets** 中选择安装包。两版独立安装和更新。
 
 - **Windows 64 位**　下载 `.exe` 安装程序，双击运行。
 - **Android**　下载通用版 `.apk`，在手机上打开安装。
