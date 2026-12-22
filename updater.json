@@ -1,17 +1,17 @@
 {
-  "version": "1.0.1",
-  "build_number": 13,
-  "release_notes": "## GeekNotes 公司版 1.0.1\n\n- 启动时不再等待更新检查。新版在后台下载，Windows 会在结束编辑后自动安装并重新打开，Android 下载完成后可选择立即安装或稍后处理。\n- 编辑时隐藏草稿横幅。退出时，只有仍有未保存的修改才会提示。\n- 编辑器新增宝塔、数据库、三方信息和敏感信息按钮，可在光标处插入文本块，也可直接标记选中文字。\n- 新增 MCP 敏感信息读取权限设置。需配套升级公司版服务端后，标记的文本块才会对 AI 默认隐藏。\n\n**首次升级**仍按旧版提示完成安装，之后的更新将使用新流程。如果已安装的版本号高于 1.0.1，请下载对应安装包覆盖安装，无需卸载。\n\n- Windows 64 位：`GeekNotesCompany-1.0.1-windows-x64-setup.exe`\n- Android：`GeekNotesCompany-1.0.1-android-universal.apk`\n\n个人版请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
-  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.1",
+  "version": "1.0.2",
+  "build_number": 14,
+  "release_notes": "## GeekNotes 公司版 1.0.2\n\n- Windows 安装包已包含所需的 Visual C++ 运行库，修复新电脑首次启动时提示缺少 MSVCP140.dll、VCRUNTIME140.dll 或 VCRUNTIME140_1.dll 的问题。\n- Android 同步版本号，功能不变。\n\n如果旧版无法启动，请下载对应版本的 Windows 安装包直接覆盖安装，无需卸载。\n\n- Windows 64 位：`GeekNotesCompany-1.0.2-windows-x64-setup.exe`\n- Android：`GeekNotesCompany-1.0.2-android-universal.apk`\n\n个人版请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.2",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.1/GeekNotesCompany-1.0.1-windows-x64-setup.exe",
-      "sha256": "35f0aef18392e1a2e23785c39448031315c7acf7fee395cdfa6707c081c7a777",
-      "size": 20896566
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-windows-x64-setup.exe",
+      "sha256": "dac47000ca8ecf0c9c3e21e6f64629342d5ebaefcfab4025761187a21f21a141",
+      "size": 21330241
     },
     "android-universal": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.1/GeekNotesCompany-1.0.1-android-universal.apk",
-      "sha256": "01b85e1a53fa991ab19d30ad379c8d934a4177db4432d472c47f57a6c1a307ce",
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-android-universal.apk",
+      "sha256": "79e57216f9f6896be9280a23ad9cb1ba8dc8c452b97d694c50abe6e121088a4d",
       "size": 78416421
     }
   }
