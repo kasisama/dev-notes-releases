@@ -1,18 +1,18 @@
 {
-  "version": "1.0.2",
-  "build_number": 14,
-  "release_notes": "## GeekNotes 公司版 1.0.2\n\n- Windows 安装包已包含所需的 Visual C++ 运行库，修复新电脑首次启动时提示缺少 MSVCP140.dll、VCRUNTIME140.dll 或 VCRUNTIME140_1.dll 的问题。\n- Android 同步版本号，功能不变。\n\n如果旧版无法启动，请下载对应版本的 Windows 安装包直接覆盖安装，无需卸载。\n\n- Windows 64 位：`GeekNotesCompany-1.0.2-windows-x64-setup.exe`\n- Android：`GeekNotesCompany-1.0.2-android-universal.apk`\n\n个人版请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
-  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.2",
+  "version": "1.0.3",
+  "build_number": 15,
+  "release_notes": "## GeekNotes 公司版 1.0.3\n\n- 「设置 → AI 连接」移除了个人敏感信息授权入口。敏感信息和跨成员读取权限统一由公司管理员按分组设置。\n- 原有个人令牌可继续使用。工作空间、内容类型和本人笔记写入开关仍可在客户端设置。\n- 管理员可从独立的网页后台管理成员、分组权限和全员只读密钥。\n\nWindows 和 Android 均可直接覆盖安装，无需卸载旧版。\n\n- Windows 64 位：`GeekNotesCompany-1.0.3-windows-x64-setup.exe`\n- Android：`GeekNotesCompany-1.0.3-android-universal.apk`\n\n个人版请前往[个人版下载页](https://github.com/kasisama/dev-notes-releases/releases/latest)。",
+  "release_page": "https://github.com/kasisama/dev-notes-releases/releases/tag/company-v1.0.3",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-windows-x64-setup.exe",
-      "sha256": "dac47000ca8ecf0c9c3e21e6f64629342d5ebaefcfab4025761187a21f21a141",
-      "size": 21330241
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.3/GeekNotesCompany-1.0.3-windows-x64-setup.exe",
+      "sha256": "5bb73b8094c24c34957912e6db562ee34d1e57dc7b4d95439e60358b5a4c6ac1",
+      "size": 21318365
     },
     "android-universal": {
-      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.2/GeekNotesCompany-1.0.2-android-universal.apk",
-      "sha256": "79e57216f9f6896be9280a23ad9cb1ba8dc8c452b97d694c50abe6e121088a4d",
-      "size": 78416421
+      "url": "https://github.com/kasisama/dev-notes-releases/releases/download/company-v1.0.3/GeekNotesCompany-1.0.3-android-universal.apk",
+      "sha256": "4111eda2b490dd94f676dd76b51ae1a6dbc9830234d2c9d2ecfdee7701b045c1",
+      "size": 77842981
     }
   }
 }
